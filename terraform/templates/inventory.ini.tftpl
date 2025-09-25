@@ -1,0 +1,13 @@
+[all:vars]
+ansible_user=ubuntu
+ansible_ssh_private_key_file=${ssh_key_path}
+ansible_ssh_common_args='-o StrictHostKeyChecking=accept-new'
+
+[web]
+web1 ansible_host=${web_private_ip}
+
+[db]
+db1 ansible_host=${db_private_ip}
+
+[workstation]
+ws1 ansible_host=${ws_private_ip}
